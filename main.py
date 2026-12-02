@@ -39,7 +39,7 @@ def chat(request: ChatRequest):
     start = time.perf_counter()
 
     response = client.models.generate_content(
-        model="gemini-3.8-flash",
+        model="gemini-3.5-flash-lite",
         contents=request.message,
         config=genai.types.GenerateContentConfig(
             system_instruction=SANAN_KNOWLEDGE,
